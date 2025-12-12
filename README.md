@@ -20,7 +20,7 @@ Backend architecture, AI/ML integration, and technical leadership. I've spent a 
 **Staff Engineer AI & Backend** (2024-Present)
 - Leading AI Labs: built production AI workflows for content translation, SEO, summarization
 - Developed MCP (Model Context Protocol) server for LLM-CMS integration
-- 1,500+ commits across microservices platform
+- Many thousands of commits across microservices platform in a private monorepo
 - Token usage tracking and cost optimization across multiple LLM providers
 
 **Engineering Lead - Core** (2022-2024)
