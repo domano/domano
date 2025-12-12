@@ -157,4 +157,4 @@ I thrive where technical excellence meets pragmatic delivery:
 - 📍 Bonn, Germany | Remote-friendly
 ---
 
-*"I love efficient and simple solutions!" - That's been my north star for a decade. You'll see it in my code, my architecture decisions, and how I lead teams.*
+*"I love efficient and simple solutions!" That's been my north star for a decade. You'll see it in my code, my architecture decisions, and how I lead teams.*
